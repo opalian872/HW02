@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HW02/HW02.vcxproj" Id="d05bf298-1d66-4fe2-ad72-ac3c798fedb6" />
+  <Project Path="HW02_Expanded/HW02_Expanded.vcxproj" Id="d4e788a5-dae2-4833-af1b-c1c3e689fb8e" />
+</Solution>
